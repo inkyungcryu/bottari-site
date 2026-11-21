@@ -31,7 +31,7 @@
       <div class="mark">BOTTARI</div>
       <nav aria-label="페이지 이동"><a href="index.html">보따리 안내</a> · <a href="support.html">지원</a> · <a href="#english">English</a></nav>
       <h1>개인정보 처리방침</h1>
-      <p class="date">시행일: 2026년 11월 9일</p>
+      <p class="date">시행일: 2026년 11월 21일</p>
 
       <p class="lead">보따리는 한국 방문을 준비하는 데 필요한 여행 날짜, 장소, 할 일과 노트를 정리하는 앱입니다. 앱의 기본 기록은 기기에 저장하며 서버에 올려 보관하거나 동기화하지 않습니다. 사용자가 AI로 읽기를 요청할 때에는 아래에 설명한 자료가 처리를 위해 전송됩니다.</p>
 
@@ -69,7 +69,7 @@
 
       <section>
         <h2>장소 검색</h2>
-        <p>사용자가 장소의 지점을 찾으면 장소 이름과 동네를 담은 검색어가 Supabase 서버를 거쳐 Kakao 장소 검색 API로 전달되어 Kakao가 처리합니다. Kakao의 개인정보 처리는 <a href="https://www.kakao.com/policy/privacy" rel="noreferrer">Kakao 개인정보 처리방침</a>을 따릅니다. 장소 검색 시 앱은 기기의 정확한 위치(GPS)를 수집하거나 전송하지 않습니다.</p>
+        <p>사용자가 장소나 숙소를 검색하거나 장소 이름을 적는 동안 결과를 보여 줄 때, 입력한 글자(장소나 숙소 이름, 동네)가 Supabase 서버를 거쳐 장소 검색 서비스로 전달되어 그 서비스가 처리합니다. 한국 여행의 장소 검색과 지점 찾기는 Kakao 장소 검색 API를, 숙소 검색과 한국 밖 여행의 장소 검색은 Google Places API를 씁니다. 한국 여행에서 Kakao 검색 결과가 없을 때 사용자가 원하면 Google에서도 찾아보며, Google 검색 한도에 닿으면 한국 여행의 숙소 검색은 Kakao로 합니다. Google에는 검색어와 함께, 한 번의 검색을 묶기 위해 앱이 검색할 때마다 새로 만드는 임의의 세션 토큰이 전달됩니다. 이 토큰은 사용자나 기기를 식별하지 않고 검색이 끝나면 버려집니다. 검색 범위를 좁히기 위해 여행 목적지의 대략적인 위치(나라, 도시 중심 좌표와 반경)도 함께 전달됩니다. 기기의 위치가 아닙니다. 여행 목적지를 검색할 때도 입력한 글자가 Google로 전달됩니다. 장소를 고르면 그 장소의 ID, 주소, 위치(좌표)를 Google에서 받아 오며, 평점·영업시간·사진은 요청하지 않습니다. Kakao의 개인정보 처리는 <a href="https://www.kakao.com/policy/privacy" rel="noreferrer">Kakao 개인정보 처리방침</a>을, Google의 처리는 <a href="https://policies.google.com/privacy" rel="noreferrer">Google 개인정보처리방침</a>과 <a href="https://cloud.google.com/maps-platform/terms" rel="noreferrer">Google Maps Platform 서비스 약관</a>을 따릅니다. 서버는 같은 장소를 다시 검색하지 않도록 Google에서 받은 장소 정보를 최대 30일 동안 임시로 보관하고, 30일이 지나면 지웁니다. 앱도 이 기기에 저장한 Google의 위치(좌표)와 주소를 받은 지 30일이 지나면 지우고 장소 ID만 남기며, 다가오는 여행에서 그 장소의 위치가 필요하면 장소 ID로 Google에서 다시 받아 옵니다. 장소 검색 시 앱은 기기의 정확한 위치(GPS)를 수집하거나 전송하지 않습니다. 검색 결과 화면에는 Google Maps 표기가 함께 나옵니다.</p>
       </section>
 
       <section>
@@ -97,7 +97,7 @@
 
       <div class="english" id="english" lang="en">
         <h1>Privacy Policy</h1>
-        <p class="date">Effective: November 9, 2026</p>
+        <p class="date">Effective: November 21, 2026</p>
         <p class="lead">Bottari is an app for organizing the trip dates, places, tasks, and notes you need to prepare for a visit to Korea. The app’s records stay on your device and are not uploaded to a server or synced. When you ask the app to read something with AI, the material described below is sent for processing.</p>
 
         <section>
@@ -134,7 +134,7 @@
 
         <section>
           <h2>Place search</h2>
-          <p>When you look up a branch of a place, a search query containing the place name and area is sent through a Supabase server to the Kakao local search API, and Kakao processes it. Kakao’s handling of data is governed by <a href="https://www.kakao.com/policy/privacy" rel="noreferrer">Kakao’s Privacy Policy</a>. For place search, the app does not collect or send your device’s precise (GPS) location.</p>
+          <p>When you search for a place or a place to stay, or while you type a place name and the app shows matching places, the words you type (the place or hotel name and area) are sent through a Supabase server to a place search service, which processes them. Place search and branch lookup for trips to Korea use the Kakao local search API; hotel search, and place search for trips outside Korea, use the Google Places API. For trips to Korea, if Kakao finds nothing, you can choose to search Google as well, and if the daily Google limit is reached, hotel search for trips to Korea uses Kakao. Along with your search words, Google receives a random session token that the app creates for each search to group its requests; the token does not identify you or your device and is discarded when the search ends. To narrow results, the approximate location of your trip destination (the country, the city center coordinates and a radius) is also sent. This is not your device’s location. When you search for a trip destination, the words you type are also sent to Google. When you choose a place, the app receives its ID, address and location (coordinates) from Google; it does not request ratings, opening hours or photos. Kakao’s handling of data is governed by <a href="https://www.kakao.com/policy/privacy" rel="noreferrer">Kakao’s Privacy Policy</a>, and Google’s by the <a href="https://policies.google.com/privacy" rel="noreferrer">Google Privacy Policy</a> and the <a href="https://cloud.google.com/maps-platform/terms" rel="noreferrer">Google Maps Platform Terms of Service</a>. To avoid repeating the same lookup, the server temporarily keeps place details received from Google for up to 30 days and deletes them after that. The app also deletes the Google location (coordinates) and address stored on this device 30 days after receiving them, keeping only the place ID, and fetches the location again from Google by place ID when an upcoming trip needs it. For place search, the app does not collect or send your device’s precise (GPS) location. Search results show Google Maps attribution.</p>
         </section>
 
         <section>
