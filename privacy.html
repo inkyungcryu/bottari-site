@@ -31,7 +31,7 @@
       <div class="mark">BOTTARI</div>
       <nav aria-label="페이지 이동"><a href="index.html">보따리 안내</a> · <a href="support.html">지원</a> · <a href="#english">English</a></nav>
       <h1>개인정보 처리방침</h1>
-      <p class="date">시행일: 2026년 12월 8일</p>
+      <p class="date">시행일: 2026년 12월 11일</p>
 
       <p class="lead">보따리는 한국 방문을 준비하는 데 필요한 여행 날짜, 장소, 할 일과 노트를 정리하는 앱입니다. 앱의 기본 기록은 기기에 저장하며 서버에 올려 보관하거나 동기화하지 않습니다. 사용자가 AI로 읽기를 요청할 때에는 아래에 설명한 자료가 처리를 위해 전송됩니다.</p>
 
@@ -68,7 +68,7 @@
         <p>사용자가 링크를 붙여 넣으면 앱이 사용자의 기기에서 그 링크의 웹사이트에 직접 접속해 미리보기 정보(제목과 설명 글, 대표 이미지)를 가져옵니다. 이때 해당 웹사이트는 사용자의 기기에서 온 요청을 받습니다. 앱은 로그인하지 않으며, 로그인이 필요한 내용은 읽지 않습니다.</p>
         <p>가져온 제목과 설명 글을 AI 읽기에 사용하며, 링크 주소와 대표 이미지는 보따리 서버로 보내지 않습니다. 대표 이미지는 기기에 저장합니다. 아래 두 경우를 빼면 페이지의 본문과 사진도 보내지 않습니다.</p>
         <p><strong>네이버 블로그 글.</strong> 네이버 블로그 글 링크는 앱이 사용자의 기기에서 그 글을 가져와 읽습니다. 글에 지도가 들어 있으면 지도에 적힌 가게 이름을 기기에서 읽고, 그 이름과 위치를 장소 검색(Kakao)에 보내 지점을 찾습니다. 이 경우 본문은 AI 읽기에 보내지 않습니다. 글에 지도가 없을 때에만 제목과 본문 글(최대 4,000자)을 Supabase 서버를 거쳐 Anthropic API로 전송해 읽습니다. 보따리 서버는 네이버에 접속하지 않으며 글을 저장하지 않습니다. 네이버 카페 글은 링크로 읽지 않습니다.</p>
-        <p><strong>인스타그램 게시물의 사진.</strong> 인스타그램 게시물 링크에서 글만으로 장소나 할 일을 찾지 못한 경우에만, 앱이 사용자의 기기에서 인스타그램에 한 번 더 접속해 그 게시물의 공개 사진(최대 10장)을 내려받고, 이 사진을 글과 함께 Supabase 서버를 거쳐 Anthropic API로 전송해 읽습니다. 보따리 서버는 인스타그램에 접속하지 않으며 사진을 저장하지 않습니다. 앱은 읽는 동안에만 사진을 기기에 임시로 두고 읽은 뒤 지웁니다. 글에서 장소를 찾은 경우와 릴스, 다른 웹사이트의 링크에서는 사진을 보내지 않습니다.</p>
+        <p><strong>인스타그램 게시물의 사진.</strong> 인스타그램 게시물 링크의 글에서 장소를 찾지 못한 경우에만(할 일만 찾은 경우 포함), 앱이 사용자의 기기에서 인스타그램에 한 번 더 접속해 그 게시물의 공개 사진(최대 10장)을 내려받고, 이 사진을 글과 함께 Supabase 서버를 거쳐 Anthropic API로 전송해 읽습니다. 보따리 서버는 인스타그램에 접속하지 않으며 사진을 저장하지 않습니다. 앱은 읽는 동안에만 사진을 기기에 임시로 두고 읽은 뒤 지웁니다. 글에서 장소를 찾은 경우와 릴스, 다른 웹사이트의 링크에서는 사진을 보내지 않습니다.</p>
       </section>
 
       <section>
@@ -103,7 +103,7 @@
 
       <div class="english" id="english" lang="en">
         <h1>Privacy Policy</h1>
-        <p class="date">Effective: December 8, 2026</p>
+        <p class="date">Effective: December 11, 2026</p>
         <p class="lead">Bottari is an app for organizing the trip dates, places, tasks, and notes you need to prepare for a visit to Korea. The app’s records stay on your device and are not uploaded to a server or synced. When you ask the app to read something with AI, the material described below is sent for processing.</p>
 
         <section>
@@ -139,7 +139,7 @@
           <p>When you paste a link, the app connects directly from your device to that website and reads its preview information (title, description, and a main image). That website receives the request from your device. The app does not log in, and it does not read content that requires a login.</p>
           <p>The title and description are used for AI reading. The link address and the main image are not sent to Bottari’s server. The main image is saved on your device. Except in the two cases below, the page’s body text and photos are not sent either.</p>
           <p><strong>Naver blog posts.</strong> For a Naver blog post link, the app fetches and reads the post from your device. If the post contains a map, the app reads the store names written on the map on your device and sends those names and locations to place search (Kakao) to find the branch. In that case, the body text is not sent for AI reading. Only when the post has no map are its title and body text (up to 4,000 characters) sent through a Supabase server to the Anthropic API to be read. Bottari’s server does not connect to Naver and does not store the post. Naver Cafe posts are not read from links.</p>
-          <p><strong>Photos in an Instagram post.</strong> Only when no place or to-do could be found from the text of an Instagram post link, the app connects to Instagram once more from your device, downloads that post’s public photos (up to 10), and sends them together with the text through a Supabase server to the Anthropic API to be read. Bottari’s server does not connect to Instagram and does not store the photos. The app keeps the photos on your device only while reading and deletes them afterward. Photos are not sent when a place was found from the text, or for Reels and links to other websites.</p>
+          <p><strong>Photos in an Instagram post.</strong> Only when no place could be found in the text of an Instagram post link (even if a to-do was found), the app connects to Instagram once more from your device, downloads that post’s public photos (up to 10), and sends them together with the text through a Supabase server to the Anthropic API to be read. Bottari’s server does not connect to Instagram and does not store the photos. The app keeps the photos on your device only while reading and deletes them afterward. Photos are not sent when a place was found from the text, or for Reels and links to other websites.</p>
         </section>
 
         <section>
